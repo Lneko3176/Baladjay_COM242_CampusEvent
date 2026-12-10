@@ -30,4 +30,6 @@ Explain:
 2. Why does opening the venue use an **implicit** Intent?
 3. How does the receiver tell **0 seats** apart from **missing** seat data?
 
-> 
+> I used an explicit Intent to open Event Details because the screen is inside the app and the EventDetailsActivity is the class. 
+> The venue uses an implicit intent because the app doesn't know which map app will be used. It only describes the action and the geo: location, and Android finds an app that can handle it. If none exists, the ActivityNotFoundException is caught and the app shows a Toast instead of crashing. 
+> For the seats, the default is -1, so if someone enters 0 it shows "Seats: 0", but if nothing was sent it shows "Seats unavailable".

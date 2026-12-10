@@ -13,13 +13,13 @@ LabSelfCheckTest: ___ / 8 passed. If any failed, write the test name and what yo
 
 | # | Test | Input or change | Expected result | Actual result | Pass? |
 |---|------|-----------------|-----------------|---------------|-------|
-| 1 | Valid input | Campus Tech Expo, 40 | Details: Campus Tech Expo · Seats: 40 · National University Manila | | |
-| 2 | Zero seats | Campus Tech Expo, 0 | Seats: 0 | | |
-| 3 | Blank title | (spaces), 40 | Error on title, stays on form | | |
-| 4 | Blank seats | Campus Tech Expo, (blank) | Error on seats, stays on form | | |
-| 5 | Too large | Campus Tech Expo, 2147483648 | Error on seats, stays on form | | |
-| 6 | Missing data | SEATS and VENUE putExtra lines commented out | Seats unavailable · Venue unavailable · map button disabled | | |
-| 7 | Map handoff | Tap Open venue in Maps | Map app opens, or "No map app available." and the screen stays open | | |
+| 1 | Valid input | Campus Tech Expo, 40 | Details: Campus Tech Expo · Seats: 40 · National University Manila |Opened Event Details and it showed the title, seats, and National University Manila |Yes |
+| 2 | Zero seats | Campus Tech Expo, 0 | Seats: 0 |Showed Seats: 0 |Yes |
+| 3 | Blank title | (spaces), 40 | Error on title, stays on form |Error showed "Enter an event title" |Yes |
+| 4 | Blank seats | Campus Tech Expo, (blank) | Error on seats, stays on form |Error showed "Enter a whole numer of 0 or more" |Yes |
+| 5 | Too large | Campus Tech Expo, 2147483648 | Error on seats, stays on form |Error still show the same |Yes |
+| 6 | Missing data | SEATS and VENUE putExtra lines commented out | Seats unavailable · Venue unavailable · map button disabled |Showed "Seats Unavailable" and "Venue unavailable". The maps button is also disabled. |Yes |
+| 7 | Map handoff | Tap Open venue in Maps | Map app opens, or "No map app available." and the screen stays open |Google Maps opened with a search for National University. |Yes |
 
 Screenshots attached (file names): ______________________
 
